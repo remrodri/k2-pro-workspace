@@ -1,8 +1,8 @@
 # Constitución de k2-pro-workspace · v1.0
 
-**BORRADOR pendiente de aprobación explícita de Rodrigo.**
+**VIGENTE · Aprobada por Rodrigo el 2026-12-30.**
 
-El proyecto busca construir un emprendimiento rentable con la Creality K2 Pro Combo A. Estos principios regirán toda especificación, plan, tarea y actuación de agentes una vez aprobados.
+El proyecto busca construir un emprendimiento rentable con la Creality K2 Pro Combo A. Estos principios rigen toda especificación, plan, tarea y actuación de agentes. En caso de conflicto, se priorizan en este orden la seguridad de las personas y del equipo, el cumplimiento legal y las licencias, la calidad y los requisitos acordados, la rentabilidad por hora de máquina y la eficiencia operativa y automatización.
 
 ## 1. Seguridad y calidad acordada
 

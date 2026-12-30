@@ -20,9 +20,9 @@
 
 ## Por confirmar
 
-- Aprobación de la constitución y primera spec.
+- Elección de la primera iniciativa y aprobación de su especificación.
 - Configuración real del equipo, firmware, boquillas, CFS, slicer, materiales y estado de calibración.
 - Estrategia para archivos voluminosos y respaldo remoto.
 
 ## Estado y próxima acción
-Constitución v1.0 en borrador. Esperar aprobación explícita de Rodrigo antes de elegir la primera iniciativa. No hay resultados técnicos recuperados del repositorio perdido.
+Rodrigo aprobó expresamente la [Constitución v1.0](docs/constitution.md) el 2026-12-30 para establecer las reglas del proyecto tras la entrevista. Está vigente. El siguiente paso es elegir la primera iniciativa. No hay resultados técnicos recuperados del repositorio perdido.
