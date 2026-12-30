@@ -1,0 +1,25 @@
+# Secrets/local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.local/
+# OS/editor caches
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+# Temporary or machine-specific output
+*.tmp
+*.bak
+*.gcode
+*.gcode.gz
+*.bgcode
+*.log
+output/
+cache/
+# Personal/commercial data
+business/private/
