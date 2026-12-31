@@ -1,15 +1,15 @@
 # Tareas — SPEC-002 · Diseño 3D desde imágenes y videos
 
-[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. Todas las tareas están pendientes.
+[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. T1 completada. T2 a T12 pendientes.
 
 Ejecutar una tarea autorizada por vez. Antes de comenzar, confirmar sus dependencias y preparar la prueba indicada. Registrar en validation.md el identificador de tarea, los RF, el entorno, la fecha, el resultado observado y la evidencia. Marcar **NO EJECUTADO** si falta una prueba y documentar el bloqueo. Evitar datos privados y archivos voluminosos en Git.
 
 T1 termina con el diagnóstico, aunque falte una herramienta. Para cada tarea posterior comprobar que sus recursos estén disponibles. T5 puede avanzar sin video y T11 puede usar datos de prueba sin esperar un laminado real.
 
-- [ ] T1. Verificar el entorno local. RF: RF-1, RF-9, RF-10. Depende de: ninguna.
-  - Prueba: Consultar versiones y disponibilidad de Codex, OpenCode, Python, FreeCAD, Blender, FFmpeg y Creality Print. Comprobar los intérpretes de ambos motores y la entrada visual de cada agente con una imagen de prueba autorizada.
+- [x] T1. Verificar el entorno local. RF: RF-1, RF-9, RF-10. Depende de: ninguna.
+  - Prueba: Consultar versiones y disponibilidad de Codex, OpenCode, Python, FreeCAD, Blender, FFmpeg y Creality Print. Comprobar los intérpretes de ambos motores y la entrada visual de Codex con una imagen de prueba autorizada. Rodrigo excluyó la prueba visual de OpenCode de T1.
   - Hecho cuando: Cada comprobación tiene resultado o bloqueo reproducible. Identificar qué tareas pueden avanzar. No instalar durante el diagnóstico.
-  - Evidencia: validation.md, apartado T1. Inventario sin rutas personales y resultados por agente y motor.
+  - Evidencia: [Validación de T1](validation.md). Inventario sin rutas personales y resultados por agente y motor.
 
 - [ ] T2. Crear la entrada compartida. RF: RF-1, RF-10. Depende de: T1.
   - Prueba: Abrir la raíz del proyecto en ambos agentes y solicitar un diseño desde una referencia.
