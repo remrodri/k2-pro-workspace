@@ -1,6 +1,6 @@
 # Tareas — SPEC-002 · Diseño 3D desde imágenes y videos
 
-[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. T1 completada. T2 completada. T3 a T12 pendientes.
+[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. T1 completada. T2 completada. T3 completada. T4 completada. T5 a T12 pendientes.
 
 Ejecutar una tarea autorizada por vez. Antes de comenzar, confirmar sus dependencias y preparar la prueba indicada. Registrar en validation.md el identificador de tarea, los RF, el entorno, la fecha, el resultado observado y la evidencia. Marcar **NO EJECUTADO** si falta una prueba y documentar el bloqueo. Evitar datos privados y archivos voluminosos en Git.
 
@@ -16,12 +16,12 @@ T1 termina con el diagnóstico, aunque falte una herramienta. Para cada tarea po
   - Hecho cuando: Ambos detectan la misma entrada .agents/skills/3d-design-generator/SKILL.md sin duplicarla ni alterar spec-generator.
   - Evidencia: validation.md, apartado T2. Ruta relativa y registro de activación por agente.
 
-- [ ] T3. Analizar imágenes. RF: RF-1, RF-2. Depende de: T2.
+- [x] T3. Analizar imágenes. RF: RF-1, RF-2. Depende de: T2.
   - Prueba: Usar fotos autorizadas con una cara oculta, una escala conocida y dos vistas contradictorias.
   - Hecho cuando: Se identifican vistas, origen, escala, zonas desconocidas y discrepancias sin inventar medidas.
-  - Evidencia: validation.md, apartado T3. Tabla de referencias y observaciones.
+  - Evidencia: [Validación de T3](validation.md). Tabla de referencias y observaciones.
 
-- [ ] T4. Procesar video y entradas mixtas. RF: RF-1, RF-2. Depende de: T3.
+- [x] T4. Procesar video y entradas mixtas. RF: RF-1, RF-2. Depende de: T3.
   - Prueba: Usar FFmpeg localmente con un video que contenga cuadros borrosos y repetidos. Repetir con una foto adicional.
   - Hecho cuando: Las vistas útiles conservan marcas temporales y se contrastan con la foto. Solo se comparten referencias autorizadas.
   - Evidencia: validation.md, apartado T4. Selección de fotogramas y motivos de descarte.

@@ -38,3 +38,46 @@ RF-1 y RF-10, detección de la entrada únicamente. Resultado favorable para T2.
 - Codex app-server, skills/list desde la raíz con recarga forzada. Entrada .agents/skills/3d-design-generator/SKILL.md habilitada, sin errores de catálogo.
 - OpenCode CLI en modo standalone, petición de un soporte desde una foto. Un proveedor simulado en localhost solicitó explícitamente la herramienta skill con el identificador 3d-design-generator. La prueba aislada falló. Al ejecutarla con acceso al proyecto devolvió el contenido de la entrada compartida, incluida la referencia a SPEC-002.
 - La detección en Codex y la carga explícita en OpenCode no acreditan selección automática por un modelo real, análisis visual ni generación de geometría. Esas pruebas quedan pendientes.
+
+## T3 · Análisis de imágenes · 2026-12-30
+
+RF-1 y RF-2. Prueba en Codex. Ejecutar desde esta carpeta python tests/generate-views.py con la ruta de una carpeta nueva como argumento. Las tres imágenes son sintéticas. Las dos primeras representan la misma pieza con el ancho horizontal y un patrón naranja de 20 mm en el plano de cada vista. La tercera es un control independiente.
+
+| Origen | Vista declarada | Escala | Observación | Pendiente |
+|---|---|---|---|---|
+| frente.png | Frontal | 20 mm / 100 px | Contorno rectangular de 300 px de ancho, estimación de 60 mm | Cara posterior y profundidad del círculo |
+| superior.png | Superior | 20 mm / 100 px | Ancho de 250 px, estimación de 50 mm | Conflicto con la frontal |
+| sin-escala.png | Sin orientación confirmada | Desconocida | Ancho de 210 px | Dimensión física desconocida |
+
+Inspección visual de los PNG y recuento de píxeles azules en la fila 40 y naranjas en la 205. La diferencia de 10 mm queda abierta. Pedir el ancho exterior entre los bordes izquierdo y derecho. No asumir que el círculo atraviesa la pieza.
+
+### Fotografías reales · 2026-12-30
+
+Rodrigo aportó tres fotos en esta conversación y declaró 10 cm de altura (100 mm) y 2 cm de grosor (20 mm). Se interpretan provisionalmente como altura del lateral en posición de uso y espesor del panel. Falta confirmar los extremos de medición. Referencias en orden de envío, sin copiar los originales al repositorio.
+
+| Referencia | Vista y rasgos visibles | Escala y límites |
+|---|---|---|
+| R1 · 541f2212 | Cara interior oblicua. Panel oscuro con esquinas redondeadas, ranuras paralelas y cinco alojamientos circulares libres más una varilla en la sexta posición aparente. | La mano oculta parte del contorno. Profundidad, diámetro y separación de centros desconocidos. |
+| R2 · 48710964 | Exterior del lateral montado, con franja superior lisa y relieves horizontales. No se ven aberturas exteriores en la zona correspondiente. | La perspectiva impide usar la relación ancho/alto como medida directa. Los alojamientos podrían ser ciegos, sin confirmación. |
+| R3 · 23ab3f93 | Vista parcial desde arriba de las varillas paralelas y el canto del lateral. | El recorte impide medir el largo completo o determinar el sistema de retención. |
+
+Las vistas son compatibles con un soporte de seis varillas. No se identifican cotas contradictorias entre las fotos. La diferencia de 10 mm pertenece exclusivamente al control sintético. No se asignó escala uniforme en mm/px ni se extrapolaron medidas entre planos. Antes de dimensionar encajes, pedir el diámetro exterior de una varilla en la zona de inserción.
+
+Resultado de T3 satisfactorio para el análisis visual en Codex con referencias reales y el control sintético de discrepancias. Quedan sin validar el ajuste físico y la generación de geometría. La validación integral de RF-1 y RF-2 corresponde a T12.
+
+## T4 · Video y entradas mixtas · 2026-12-30
+
+RF-1 y RF-2. Video de repisa modular aportado por Rodrigo (L_ESJ_dwAwg). FFprobe registró 1080 × 1920, 60 fps y 39,733 s. Inspección local en Codex cada dos segundos y ampliación del montaje. El extractor de la skill recibió 3, 4.5, 4.501, 10, 12, 14, 24, 26 y 38 segundos. Generó ocho JPG y vistas.csv. Las dos solicitudes próximas a 4,5 s identificaron el mismo cuadro 270.
+
+| Tiempo y cuadro | Selección y contraste |
+|---|---|
+| 3 s · 180 | Se introducen varillas en el lateral, coherente con R1. |
+| 4,5 s · 270 | Seis varillas en fila, confirma el recuento inferido en R1. |
+| 10 s · 600 | Vista del conjunto invertido. No usar para medir el lateral por oclusión. |
+| 12 s · 720 | Descartado para geometría por desenfoque y manos en primer plano. |
+| 14 s · 840 | Ranuras compatibles con R2 y dos apoyos transparentes en el canto inferior. |
+| 24 s · 1440 | Detalle de montaje inferior junto a las varillas. No permite deducir el mecanismo de fijación. |
+| 26 s · 1560 | Módulo bajo la cubierta. Sirve para identificar el uso del espacio. |
+| 38 s · 2280 | Conjunto montado con varillas expuestas, compatible con R3. |
+
+En la muestra general se descartó la vista de 18 s para geometría por repetir el detalle de 16 s sin aportar otro ángulo útil del lateral. Los descartes visuales los realizó el agente. Las fotos y el video no determinan diámetro, paso ni profundidad de inserción. Los 100 y 20 mm siguen siendo medidas declaradas. Resultado favorable para T4 en Codex. El material audiovisual se procesó localmente.

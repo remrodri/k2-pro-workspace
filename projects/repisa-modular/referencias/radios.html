@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Repisa · Radios concéntricos</title>
+<style>body{font:17px system-ui;color:#173046;max-width:940px;margin:4% auto;padding:16px}label{display:inline-block;margin:10px}input{width:80px;font:inherit;padding:6px}svg{width:100%;background:#f1f6fa}strong{color:#08745b}p{line-height:1.5}</style>
+<h2>Repisa modular · Esquinas superiores</h2>
+<label>Ø alojamiento (mm) <input id="dia" type="number" min="10" max="29" step=".01" value="21.30"></label>
+<label>Margen común (mm) <input id="pad" type="number" min="1" max="8" step=".01" value="3"></label>
+<p id="info"></p><svg viewBox="0 0 940 572" id="drawing" role="img" aria-label="Vista frontal de la franja superior y detalle de la esquina izquierda"></svg>
+<p>El centro de cada arco coincide con el del alojamiento extremo. El margen se mide desde la pared del alojamiento. El diámetro inicial es provisional y no incluye holgura. Solo se muestra la franja superior.</p>
+<script>
+const el=id=>document.getElementById(id),fmt=x=>x.toFixed(2).replace('.',',')
+function draw(){
+let d=el('dia').valueAsNumber,m=el('pad').valueAsNumber,r=d/2,R=r+m,p=(200-2*R)/5
+if(!Number.isFinite(R)||d<10||d>29||m<1||m>8){el('drawing').innerHTML='';el('info').textContent='Usá un diámetro de 10 a 29 mm y un margen de 1 a 8 mm.';return}
+el('info').innerHTML='<strong>Radio exterior '+fmt(R)+' mm</strong> · Paso '+fmt(p)+' mm · Entre alojamientos '+fmt(p-d)+' mm'
+let s=140/R
+let a='<g transform="translate(40 32) scale(4.3)" fill="#d5e5ef" stroke="#173046" stroke-width=".4"><path d="M0 42V'+R+'A'+R+' '+R+' 0 0 1 '+R+' 0H'+(200-R)+'A'+R+' '+R+' 0 0 1 200 '+R+'V42"/>'
+for(let i=0;i<6;i++)a+='<circle fill="white" cx="'+(R+i*p)+'" cy="'+R+'" r="'+r+'"/>'
+a+='</g><g transform="translate(208 390)"><path fill="#d5e5ef" d="M-140 140V0A140 140 0 0 1 0 -140H160V140Z"/><path stroke="#08745b" stroke-width="5" fill="none" d="M-140 0A140 140 0 0 1 0 -140"/><circle fill="white" stroke="#2472cc" stroke-width="3" r="'+r*s+'"/><path stroke="#173046" fill="none" d="M-151 0H12M0 -151V12M0 0L-99 -99"/><path stroke="#e07d20" stroke-width="5" d="M-99 -99L-'+(r*s/Math.SQRT2)+' -'+(r*s/Math.SQRT2)+'"/><circle r="4"/></g>'
+for(let [i,t,c] of [[0,'Radio interior = '+fmt(r)+' mm','#2472cc'],[1,'Margen = '+fmt(m)+' mm','#b05b10'],[2,'Radio exterior = '+fmt(R)+' mm','#08745b'],[3,'Centro a '+fmt(R)+' mm de ambos bordes','#173046']])a+='<text x="405" y="'+(305+i*58)+'" fill="'+c+'" font-size="22">'+t+'</text>'
+el('drawing').innerHTML=a}
+document.oninput=draw;draw()
+</script></html>
