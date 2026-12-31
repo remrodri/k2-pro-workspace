@@ -7,3 +7,14 @@ Primera prueba elegida: perfil recto de 90° con retención inferior. Usar outpu
 Desde esta carpeta ejecutar rails.py y después orient.py con el Python de FreeCAD. Regeneran los dos STEP y el STL. El STEP recto está en orientación de diseño. El STEP de 45° es comparativo. La malla del STL está cerrada y su volumen es 13 042 mm³. Laminado, impresión, deslizamiento y orientación del soporte completo pendientes.
 
 Las vistas HTML en referencias son bocetos preliminares. El visor antiguo usa un canal simétrico y el simulador de radios parte de un diámetro provisional. Para la probeta prevalece la geometría STEP.
+
+## Lateral completo · v0.2
+
+Ejecutar lateral.py con Python de FreeCAD para regenerar los archivos CAD y STL en outputs. La vista HTML incorpora una copia del STL de esta versión. Frente X=0, entrada posterior X=200, alojamientos en Y=0, base Z=0. Un lateral de 200 × 100 × 20 mm con seis alojamientos ciegos de Ø 21,5 × 17 mm. Márgenes de 3 mm y radios concéntricos de 13,75 mm provisionales. Sin acabado adicional de aristas.
+
+Seis canales rectos por cara con retención inferior. Aberturas centradas a 37,5 mm del borde superior y luego cada 11 mm. Se subió el conjunto 2,5 mm para dejar 3 mm de base. Cada canal mide 197 mm, con tope delantero de 3 mm. Se conservan las secciones de la probeta.
+
+STEP reabierto como sólido válido. STL cerrado de un componente, volumen aproximado 301084 mm³. Verificados fondos y extremos de canales en CAD. Pendientes laminado, orientación, encaje y resistencia.
+Plano de revisión [lateral-cotas.html](outputs/lateral-cotas.html) con cotas seleccionables. Corresponde a la v0.2 y requiere actualización manual si cambia el diseño. Para laminar usar lateral.stl.
+
+[Plano por cortes v0.2](outputs/lateral-cortes.html). Desde esta carpeta, usar Python de FreeCAD con ../../.agents/skills/3d-design-generator/scripts/planos.py outputs/lateral.step cortes.json outputs/lateral-cortes.html. Ajustar cortes.json si cambia la geometría.

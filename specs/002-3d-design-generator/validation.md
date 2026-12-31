@@ -81,3 +81,7 @@ RF-1 y RF-2. Video de repisa modular aportado por Rodrigo (L_ESJ_dwAwg). FFprobe
 | 38 s · 2280 | Conjunto montado con varillas expuestas, compatible con R3. |
 
 En la muestra general se descartó la vista de 18 s para geometría por repetir el detalle de 16 s sin aportar otro ángulo útil del lateral. Los descartes visuales los realizó el agente. Las fotos y el video no determinan diámetro, paso ni profundidad de inserción. Los 100 y 20 mm siguen siendo medidas declaradas. Resultado favorable para T4 en Codex. El material audiovisual se procesó localmente.
+
+## T8 · Prueba parcial de vistas acotadas bajo demanda
+
+RF-5, RF-6 y RF-9. FreeCAD 26.3 procesó lateral.step con cortes Y=1 y X=13,75 mm. El HTML contiene 17 cotas incluidas seis de Ø21,5. Con una coordenada alterada a 61,123 mm rechazó la entrada por falta de vértice. Node verificó ocultación global, restauración y selección de un grupo con DOM simulado. Revisión visual de la nueva presentación y prueba en ambos agentes pendientes. T8 sigue abierta.

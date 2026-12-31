@@ -1,0 +1,67 @@
+{
+  "title": "Repisa modular · Lateral v0.2",
+  "views": [
+    {
+      "title": "Interior · Aberturas",
+      "axis": "Y",
+      "at": 1,
+      "dims": [
+        [
+          "V",
+          61,
+          64,
+          200,
+          38,
+          "Rieles"
+        ],
+        [
+          "V",
+          50,
+          61,
+          200,
+          62,
+          "Rieles"
+        ],
+        [
+          "H",
+          3,
+          200,
+          6,
+          32,
+          "Rieles"
+        ]
+      ]
+    },
+    {
+      "title": "Sección por la primera perforación",
+      "axis": "X",
+      "at": 13.75,
+      "dims": [
+        [
+          "H",
+          0,
+          17,
+          75.5,
+          46,
+          "Perforaciones"
+        ],
+        [
+          "V",
+          58,
+          64,
+          20,
+          48,
+          "Rieles"
+        ],
+        [
+          "H",
+          5,
+          15,
+          3,
+          40,
+          "Rieles"
+        ]
+      ]
+    }
+  ]
+}
