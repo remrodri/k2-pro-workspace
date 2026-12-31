@@ -1,4 +1,4 @@
-# Constitución de k2-pro-workspace · v1.0
+# Constitución de k2-pro-workspace · v1.1
 
 **VIGENTE · Aprobada por Rodrigo el 2026-12-30.**
 
@@ -37,3 +37,12 @@ Verificar los derechos de uso comercial antes de ofrecer modelos de terceros. Pr
 ## 8. Gobernanza y mejora continua
 
 Versionar los cambios relevantes, mantener [la memoria del proyecto](../MEMORY.md) y registrar cada decisión importante con fecha, motivo y evidencia disponible. Revisar periódicamente esta constitución y cuando los resultados revelen un conflicto entre principios. Toda enmienda requiere documentar el cambio, su impacto y la aprobación explícita de Rodrigo antes de entrar en vigor. Registrar versión y fecha de aprobación.
+
+## 9. Auditorías y entrega
+
+Aplicar el [flujo SDD](sdd-workflow.md) según el riesgo. Auditar el plan, definir pruebas antes de construir y revisar la implementación. Registrar hallazgos, correcciones y regresiones. La aprobación final requiere una revisión independiente del trabajo y validación por requisito. Registrar decisiones y aprendizajes reutilizables. La entrega externa requiere autorización específica.
+
+## Historial de enmiendas
+
+- 2026-12-30 · v1.0 aprobada por Rodrigo. Principios iniciales.
+- 2026-12-30 · v1.1 aprobada por Rodrigo al elegir la opción D. Añade el principio 9, responsabilidades especializadas y niveles Light, Standard y Strict. Afecta a los controles de las iniciativas abiertas y futuras. Conserva las aprobaciones anteriores y exige evidencia para los cierres pendientes.

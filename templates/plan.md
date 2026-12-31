@@ -7,4 +7,6 @@ Estado: borrador
 ## Estrategia de pruebas
 | RF | Prueba | Resultado esperado | Evidencia prevista |
 |---|---|---|---|
+## Auditoría del plan
+Nivel y motivo. Autor y revisor. Cobertura RF → tarea → prueba. Riesgos, recuperación, bloqueos y dictamen.
 ## Dependencias

@@ -4,7 +4,7 @@ Espacio de trabajo de Rodrigo Tucumán para la impresora **Creality K2 Pro Combo
 
 ## Cómo empezar
 1. Leer [AGENTS.md](AGENTS.md), [MEMORY.md](MEMORY.md) y [constitución](docs/constitution.md).
-2. Aplicar la Constitución v1.0, vigente desde el 2026-12-30.
+2. Aplicar la Constitución v1.1, vigente desde el 2026-12-30.
 3. Elegir la siguiente iniciativa en [roadmap](docs/roadmap.md).
 4. Crear una especificación con [la plantilla](templates/spec.md) y seguir el [flujo SDD](docs/sdd-workflow.md).
 

@@ -19,3 +19,8 @@ Proyecto personal de gestión técnica y comercial de una Creality K2 Pro Combo 
 
 ## Al terminar
 Verificar requisitos mediante evidencias reales o marcar NO EJECUTADO. Actualizar tasks.md, validation.md y MEMORY.md solo si hay novedades. Informar cambios, pendientes y riesgos.
+
+## Revisión v1.1
+- Aplicar los roles y niveles de docs/sdd-workflow.md. Antes de construir, verificar dependencias, auditoría del plan y pruebas previstas. Mantener una tarea autorizada por vez.
+- Usar templates/audit.md para revisiones Standard y Strict. No confundir la revisión del producto con la auditoría de la implementación. Exigir revisión final independiente y registrar regresiones y controles pendientes.
+- Al cerrar, registrar en MEMORY.md solo aprendizajes respaldados por evidencia y decisiones con fecha. No convertir recomendaciones en reglas sin aprobación.

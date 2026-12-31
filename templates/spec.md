@@ -10,6 +10,8 @@ Fecha:
 - RF-1: CUANDO [evento], EL PROCESO [respuesta observable].
 - RF-2: SI [condición no deseada], ENTONCES EL PROCESO [respuesta].
 ## Requisitos no funcionales
+## Riesgo y revisión previstos
+Nivel propuesto y motivo. Identificar los requisitos críticos.
 ## Casos límite
 ## Fuera de alcance
 ## Criterios de finalización
