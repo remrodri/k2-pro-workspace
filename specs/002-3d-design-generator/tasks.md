@@ -1,6 +1,6 @@
 # Tareas — SPEC-002 · Diseño 3D desde imágenes y videos
 
-[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. T1 completada. T2 a T12 pendientes.
+[Especificación](spec.md) y [plan técnico](plan.md) aprobados el 2026-12-30. T1 completada. T2 completada. T3 a T12 pendientes.
 
 Ejecutar una tarea autorizada por vez. Antes de comenzar, confirmar sus dependencias y preparar la prueba indicada. Registrar en validation.md el identificador de tarea, los RF, el entorno, la fecha, el resultado observado y la evidencia. Marcar **NO EJECUTADO** si falta una prueba y documentar el bloqueo. Evitar datos privados y archivos voluminosos en Git.
 
@@ -11,7 +11,7 @@ T1 termina con el diagnóstico, aunque falte una herramienta. Para cada tarea po
   - Hecho cuando: Cada comprobación tiene resultado o bloqueo reproducible. Identificar qué tareas pueden avanzar. No instalar durante el diagnóstico.
   - Evidencia: [Validación de T1](validation.md). Inventario sin rutas personales y resultados por agente y motor.
 
-- [ ] T2. Crear la entrada compartida. RF: RF-1, RF-10. Depende de: T1.
+- [x] T2. Crear la entrada compartida. RF: RF-1, RF-10. Depende de: T1.
   - Prueba: Abrir la raíz del proyecto en ambos agentes y solicitar un diseño desde una referencia.
   - Hecho cuando: Ambos detectan la misma entrada .agents/skills/3d-design-generator/SKILL.md sin duplicarla ni alterar spec-generator.
   - Evidencia: validation.md, apartado T2. Ruta relativa y registro de activación por agente.

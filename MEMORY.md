@@ -41,4 +41,4 @@ Por indicación de Rodrigo, RF-13 y T11 evalúan viabilidad económica y técnic
 
 ## Diagnóstico de T1 · 2026-12-30
 
-[Resultados de T1](specs/002-3d-design-generator/validation.md). Blender, FreeCAD y FFmpeg respondieron. Codex leyó el fotograma. La prueba visual de OpenCode se omitió por decisión de Rodrigo para T1. T2 pendiente.
+[Resultados de T1](specs/002-3d-design-generator/validation.md). Blender, FreeCAD y FFmpeg respondieron. Codex leyó el fotograma. La prueba visual de OpenCode se omitió por decisión de Rodrigo para T1. T2 completada el 2026-12-30. Entrada compartida detectada por Codex y cargada expresamente en OpenCode con proveedor local simulado. Siguiente tarea T3, análisis de imágenes.

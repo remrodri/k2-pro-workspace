@@ -30,3 +30,11 @@ Adjuntar el PNG a Codex y pedir la marca temporal y los colores sin revelar la r
 ## Próximo paso
 
 T2 puede comenzar con la entrada compartida. Para cerrar T2 hay que verificar la activación en ambos agentes. Sin cambios de configuración, instalaciones ni acciones físicas.
+
+## T2 · Entrada compartida · 2026-12-30
+
+RF-1 y RF-10, detección de la entrada únicamente. Resultado favorable para T2.
+
+- Codex app-server, skills/list desde la raíz con recarga forzada. Entrada .agents/skills/3d-design-generator/SKILL.md habilitada, sin errores de catálogo.
+- OpenCode CLI en modo standalone, petición de un soporte desde una foto. Un proveedor simulado en localhost solicitó explícitamente la herramienta skill con el identificador 3d-design-generator. La prueba aislada falló. Al ejecutarla con acceso al proyecto devolvió el contenido de la entrada compartida, incluida la referencia a SPEC-002.
+- La detección en Codex y la carga explícita en OpenCode no acreditan selección automática por un modelo real, análisis visual ni generación de geometría. Esas pruebas quedan pendientes.
